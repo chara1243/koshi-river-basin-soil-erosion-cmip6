@@ -1,0 +1,27 @@
+
+cff-version: 1.2.0
+message: "If you use this code in your research, please cite it using the metadata below."
+title: "Koshi River Basin Soil Erosion Assessment Under CMIP6 Climate Scenarios"
+abstract: >
+  Google Earth Engine implementation of historical and future soil
+  erosion assessment across seven major sub-basins of the Koshi River
+  Basin, Nepal, using the Revised Universal Soil Loss Equation (RUSLE)
+  and CMIP6 climate projections.
+authors:
+  - family-names: Bhattarai
+    given-names: Charan
+   
+version: 1.0.0
+date-released: 2026-12-08
+keywords:
+  - Koshi River Basin
+  - Soil erosion
+  - RUSLE
+  - CMIP6
+  - Google Earth Engine
+  - Climate change
+  - Nepal
+  - Soil conservation
+license: MIT
+type: software
+repository-code: "https://github.com/chara1243/koshi-river-basin-soil-erosion-cmip6"
